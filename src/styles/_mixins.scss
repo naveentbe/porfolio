@@ -1,0 +1,16 @@
+@mixin respond-md {
+  @media (min-width: 48rem) {
+    @content;
+  }
+}
+
+@mixin respond-lg {
+  @media (min-width: 64rem) {
+    @content;
+  }
+}
+
+@mixin focus-ring {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}

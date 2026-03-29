@@ -1,0 +1,52 @@
+:root {
+  /* Page (light) */
+  --color-bg: #f1f5f9;
+  --color-bg-elevated: #ffffff;
+  --color-surface: #ffffff;
+  --color-border: rgba(15, 23, 42, 0.08);
+  --color-text: #0f172a;
+  --color-text-muted: #64748b;
+
+  /* Brand – purple + warm accent (reference-style) */
+  --color-accent: #7c3aed;
+  --color-accent-dark: #5b21b6;
+  --color-accent-soft: rgba(124, 58, 237, 0.12);
+  --color-accent-hover: #6d28d9;
+  --color-hero-accent: #f5d0c5;
+  --color-hero-accent-text: #1e1b4b;
+
+  /* Hero gradient */
+  --hero-gradient: linear-gradient(135deg, #5b21b6 0%, #7c3aed 45%, #6d28d9 100%);
+
+  /* Footer band */
+  --color-footer-bg: #4c1d95;
+  --color-footer-text: #f8fafc;
+  --color-footer-muted: rgba(248, 250, 252, 0.72);
+
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-display: "Poppins", var(--font-sans);
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  --max-width: 72rem;
+  --header-height: 4.25rem;
+
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 4px 24px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 12px 40px rgba(15, 23, 42, 0.1);
+
+  --bp-md: 48rem;
+  --bp-lg: 64rem;
+}
